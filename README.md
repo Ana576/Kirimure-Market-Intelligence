@@ -15,7 +15,7 @@ O **Kirimurê Market Intelligence Hub** foi desenvolvido para apoiar essa quest�
 A proposta analítica é apoiar a priorização de mercados e a avaliação de cenários de implementação — sem confundir potencial de mercado com adesão efetiva ou receita realizada.
 ## Market Intelligence Dashboard
 
-![Kirimurê - Market Intelligence Hub](assets/dashboard-overview.png)
+![Kirimurê - Market Intelligence Hub](dashboard-overview.png)
 
 *Visão executiva de inteligência de mercado, segmentação educacional, oportunidades territoriais e potencial de expansão.*
 ## Indicadores
