@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="265" viewBox="0 0 1280 265" role="img" aria-labelledby="title desc">
+  <title id="title">Indicadores do painel Kirimurê</title>
+  <desc id="desc">16.106 escolas potenciais, 3.345.058 matrículas, 417 municípios e 83 por cento de escolas públicas.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06333D"/><stop offset="1" stop-color="#061E29"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="1279" height="264" rx="18" fill="url(#bg)" stroke="#2C6571"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="30" y="36" font-size="14" letter-spacing="2" font-weight="600" fill="#7BD7DD">PRECISÃO ANALÍTICA • VISÃO GERAL</text>
+    <g transform="translate(24 56)">
+      <rect width="296" height="150" rx="10" fill="#103F49" stroke="#37636E"/>
+      <rect x="18" y="19" width="32" height="3" rx="1.5" fill="#30CAD0"/>
+      <text x="18" y="51" font-size="16" fill="#B4D6DC">Escolas potenciais</text>
+      <text x="18" y="103" font-size="44" font-weight="700" fill="#F6FAFA">16.106</text>
+      <text x="18" y="128" font-size="14" fill="#A5C5CD">Universo escolar analisado</text>
+    </g>
+    <g transform="translate(336 56)">
+      <rect width="296" height="150" rx="10" fill="#103F49" stroke="#37636E"/>
+      <rect x="18" y="19" width="32" height="3" rx="1.5" fill="#30CAD0"/>
+      <text x="18" y="51" font-size="16" fill="#B4D6DC">Matrículas</text>
+      <text x="18" y="103" font-size="42" font-weight="700" fill="#F6FAFA">3.345.058</text>
+      <text x="18" y="128" font-size="14" fill="#A5C5CD">Educação básica</text>
+    </g>
+    <g transform="translate(648 56)">
+      <rect width="296" height="150" rx="10" fill="#103F49" stroke="#37636E"/>
+      <rect x="18" y="19" width="32" height="3" rx="1.5" fill="#FFC247"/>
+      <text x="18" y="51" font-size="16" fill="#B4D6DC">Municípios</text>
+      <text x="18" y="103" font-size="44" font-weight="700" fill="#F6FAFA">417</text>
+      <text x="18" y="128" font-size="14" fill="#A5C5CD">Cobertura territorial na Bahia</text>
+    </g>
+    <g transform="translate(960 56)">
+      <rect width="296" height="150" rx="10" fill="#103F49" stroke="#37636E"/>
+      <rect x="18" y="19" width="32" height="3" rx="1.5" fill="#30CAD0"/>
+      <text x="18" y="51" font-size="16" fill="#B4D6DC">Rede pública</text>
+      <text x="18" y="103" font-size="44" font-weight="700" fill="#F6FAFA">83%</text>
+      <text x="18" y="128" font-size="14" fill="#A5C5CD">Participação no total de escolas</text>
+    </g>
+    <text x="30" y="242" font-size="13" fill="#96BBC4">Fonte: recorte exibido no dashboard. Indicadores representam universo potencial, não resultados de implantação.</text>
+  </g>
+</svg>

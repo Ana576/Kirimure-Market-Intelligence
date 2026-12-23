@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">Kirimurê — Market Intelligence Hub</title>
+  <desc id="desc">Capa de portfólio de inteligência de mercado, com formas oceânicas e linhas de contorno animadas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#041D28"/><stop offset=".52" stop-color="#053B48"/><stop offset="1" stop-color="#06222E"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#00C7D4" stop-opacity=".27"/><stop offset="1" stop-color="#00C7D4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20D4D5" stop-opacity=".4"/><stop offset="1" stop-color="#007A91" stop-opacity=".04"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39DEE1" stop-opacity=".08"/><stop offset=".45" stop-color="#46DFE3"/><stop offset="1" stop-color="#E6C36A" stop-opacity=".36"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#74C7D0" stroke-opacity=".095"/></pattern>
+    <clipPath id="bounds"><rect width="1280" height="460" rx="18"/></clipPath>
+    <mask id="fade"><linearGradient id="fadeGrad"><stop stop-color="black"/><stop offset=".48" stop-color="black"/><stop offset=".75" stop-color="white"/></linearGradient><rect width="1280" height="460" fill="url(#fadeGrad)"/></mask>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1280" height="460" fill="url(#bg)"/>
+    <rect width="1280" height="460" fill="url(#grid)"/>
+    <ellipse cx="1050" cy="182" rx="550" ry="340" fill="url(#glow)"/>
+    <g mask="url(#fade)">
+      <path d="M440 340 C575 220 700 315 800 240 S1020 100 1120 164 S1260 115 1320 66 L1320 460 H440Z" fill="url(#sea)"/>
+      <path d="M420 392 C565 282 678 356 805 291 S1000 150 1110 210 S1220 162 1320 111 L1320 460 H420Z" fill="#149CAD" opacity=".12"/>
+      <path d="M520 423 C640 330 730 420 862 340 S1030 215 1142 274 S1240 226 1320 184 L1320 460 H520Z" fill="#05242E" opacity=".75"/>
+      <g fill="none" stroke="url(#line)" stroke-width="1.4">
+        <path d="M540 366 C690 205 805 346 912 223 S1140 118 1310 164"/>
+        <path d="M540 383 C690 222 805 363 912 240 S1140 135 1310 181"/>
+        <path d="M540 400 C690 239 805 380 912 257 S1140 152 1310 198"/>
+        <path d="M540 417 C690 256 805 397 912 274 S1140 169 1310 215"/>
+        <path d="M540 434 C690 273 805 414 912 291 S1140 186 1310 232"/>
+        <path d="M540 451 C690 290 805 431 912 308 S1140 203 1310 249"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="7s" repeatCount="indefinite"/>
+      </g>
+      <g fill="none" stroke="#50D5D9" stroke-opacity=".25" stroke-width="1.2">
+        <ellipse cx="1022" cy="185" rx="168" ry="111" transform="rotate(-25 1022 185)"/>
+        <ellipse cx="1022" cy="185" rx="194" ry="139" transform="rotate(-25 1022 185)"/>
+        <ellipse cx="1022" cy="185" rx="220" ry="167" transform="rotate(-25 1022 185)"/>
+      </g>
+      <g fill="#D4F8F6"><circle cx="883" cy="238" r="4"/><circle cx="1108" cy="113" r="3"/><circle cx="1192" cy="257" r="3"/><circle cx="1004" cy="293" r="3"/></g>
+      <g fill="#FFC247"><circle cx="1022" cy="185" r="5"/><circle cx="1022" cy="185" r="13" fill="none" stroke="#FFC247"><animate attributeName="r" values="8;25;8" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;.1;.8" dur="3.2s" repeatCount="indefinite"/></circle></g>
+    </g>
+    <rect x="36" y="36" width="1208" height="388" rx="9" fill="none" stroke="#80D5DC" stroke-opacity=".23"/>
+    <path d="M36 75V36H75 M1205 424H1244V385" fill="none" stroke="#64DDE0" stroke-width="2"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <g transform="translate(72 67)">
+        <circle cx="16" cy="16" r="15.5" fill="none" stroke="#56DCE0" stroke-width="1.4"/>
+        <path d="M6 13 Q10 8 14 13 T22 13 T30 13 M6 20 Q10 15 14 20 T22 20 T30 20" fill="none" stroke="#56DCE0" stroke-linecap="round" stroke-width="1.6"/>
+        <text x="46" y="22" fill="#91D2D8" font-size="16" font-weight="600" letter-spacing="2.6">BUSINESS INTELLIGENCE · PORTFOLIO</text>
+      </g>
+      <rect x="72" y="125" width="48" height="3" rx="1.5" fill="#FFC247"/>
+      <text x="72" y="198" fill="#F5FBFA" font-size="76" font-weight="700" letter-spacing="-2.5">KIRIMURÊ</text>
+      <text x="72" y="251" fill="#DDEFF0" font-size="35" font-weight="400" letter-spacing="-.7">Market Intelligence Hub</text>
+      <text x="74" y="296" fill="#64D5DE" font-size="21" font-weight="500">Inteligência de mercado e impacto educacional</text>
+      <text x="74" y="327" fill="#AAC5CE" font-size="15">Educação oceânica · Análise territorial · Dimensionamento de mercado</text>
+      <path d="M74 355H620" stroke="#659DAB" stroke-opacity=".55"/>
+      <text x="74" y="383" fill="#F2FBFA" font-size="18" font-weight="600">ANA RODRIGUES</text>
+      <text x="74" y="404" fill="#8AB8C4" font-size="13" letter-spacing=".8">CASE DE ANÁLISE DE DADOS • POWER BI</text>
+      <text x="1205" y="395" text-anchor="end" fill="#9BD0D5" font-size="13" font-weight="600" letter-spacing="2">DATA FOR THE OCEAN</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="459" rx="18" fill="none" stroke="#2E6673"/>
+</svg>
