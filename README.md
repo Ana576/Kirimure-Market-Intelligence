@@ -13,7 +13,11 @@ Como transformar dados educacionais em evidências para avaliar o potencial de e
 O **Kirimurê Market Intelligence Hub** foi desenvolvido para apoiar essa questão a partir de uma visão integrada do mercado educacional, reunindo indicadores de cobertura escolar, matrículas, segmentação por rede de ensino e oportunidades territoriais.
 
 A proposta analítica é apoiar a priorização de mercados e a avaliação de cenários de implementação — sem confundir potencial de mercado com adesão efetiva ou receita realizada.
+## Market Intelligence Dashboard
 
+![Kirimurê - Market Intelligence Hub](assets/dashboard-overview.png)
+
+*Visão executiva de inteligência de mercado, segmentação educacional, oportunidades territoriais e potencial de expansão.*
 ## Indicadores
 
 ![Indicadores de mercado e cobertura territorial](assets/overview.svg)
